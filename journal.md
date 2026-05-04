@@ -1,5 +1,5 @@
 # Learning Journal - May 4, 2026
-
+# Day 4
 ## 📚 Today's Learning: Git & GitHub Mastery
 Today was all about version control—specifically branching, merging, and bridging the gap between local and remote environments.
 
@@ -42,8 +42,8 @@ Set up an SSH key using `ssh-keygen` and added it to my [GitHub Settings](https:
 Instead of merging locally, I pushed a feature branch to GitHub and opened a **Pull Request**. This allows for code review and automated checks before merging into the production-ready `main` branch.
 
 ### Git Rebase vs. Merge
-- **Merge**: Creates a "merge commit" that ties two histories together. It’s non-destructive and keeps the context of when the merge happened.
-- **Rebase**: Rewrites the project history by "replaying" your changes on top of the latest `main`. It creates a cleaner, linear history but should be used carefully on shared branches.
+- **Merge**: I creates a "merge commit" that ties two histories together. It’s non-destructive and keeps the context of when the merge happened.
+- **Rebase**: I rewrites the project history by "replaying" my changes on top of the latest `main`. It creates a cleaner, linear history but should be used carefully on shared branches.
 
 ---
 
